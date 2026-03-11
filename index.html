@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPI QR Generator – Business Mode</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="layout">
+
+        <!-- LEFT: FORM -->
+        <div class="form-section">
+            <h1>UPI QR Generator</h1>
+            <p class="subtitle">Create a QR for your business</p>
+
+            <label>UPI ID</label>
+            <input id="upi" placeholder="example@upi">
+
+            <label>Business Name</label>
+            <input id="bname" placeholder="Your Business Name">
+
+            <label>Upload Logo</label>
+            <input type="file" id="logo" accept="image/*">
+
+            <button onclick="generateQR()">Generate QR</button>
+            <button id="downloadBtn" onclick="downloadQR()" disabled>
+                Download Branded QR
+            </button>
+        </div>
+
+        <!-- RIGHT: QR PREVIEW -->
+        <div class="preview-section">
+            <div id="card">
+                <img id="logoPreview">
+                <img id="qrImg">
+                <p id="namePreview"></p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
